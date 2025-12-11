@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+}
+
+nav {
+    background: #A50044; /* Barça claret */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #FDB813; /* Barça gold */
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    padding: 30px;
+}
+
+h1 {
+    color: #A50044;
+}
